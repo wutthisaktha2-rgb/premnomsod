@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เปรมนมสด - คาเฟ่นมสดและของหวาน</title>
+    <meta name="description" content="เปรมนมสด คาเฟ่มินิมอลที่เสิร์ฟนมสดแท้ 100% พร้อมของหวานแสนอร่อยในบรรยากาศอบอุ่น ละมุน สบายตา แวะมาเติมความหวานได้ทุกวัน">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="โลโก้ เปรมนมสด">
+            </a>
+            <nav class="nav-links">
+                <a href="#home" data-i18n="nav_home">หน้าแรก</a>
+                <a href="#about" data-i18n="nav_about">บรรยากาศร้าน</a>
+                <a href="#menu" data-i18n="nav_menu">เมนูแนะนำ</a>
+                <a href="#contact" data-i18n="nav_contact">ติดต่อเรา</a>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="th">TH</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav">
+        <div class="close-btn"><i class="fas fa-times"></i></div>
+        <div class="mobile-lang-switcher">
+            <button class="lang-btn active" data-lang="th">TH</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#home" data-i18n="nav_home">หน้าแรก</a>
+        <a href="#about" data-i18n="nav_about">บรรยากาศร้าน</a>
+        <a href="#menu" data-i18n="nav_menu">เมนูแนะนำ</a>
+        <a href="#contact" data-i18n="nav_contact">ติดต่อเรา</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h1 data-i18n="hero_title">เปรมนมสด</h1>
+            <p data-i18n="hero_desc">คาเฟ่นมสดแท้ 100% และของหวานแสนละมุน<br>เติมเต็มความสุขในทุกคำที่ได้ลิ้มลอง</p>
+            <a href="#menu" class="btn btn-primary" data-i18n="hero_btn">ดูเมนูของเรา</a>
+        </div>
+        <div class="hero-image-overlay"></div>
+    </section>
+
+    <!-- About Us / Atmosphere -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <h2 data-i18n="about_title">บรรยากาศร้าน</h2>
+                <p data-i18n="about_desc">มุมพักผ่อนแสนอบอุ่นในสไตล์มินิมอล ให้คุณได้ผ่อนคลายและเพลิดเพลินกับนมสดและขนมปังแสนอร่อย</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in" style="animation-delay: 0.1s;">
+                    <img src="บรรยากาศในร้าน/493940943_2527267730945907_8741123150059989016_n.jpg" alt="บรรยากาศร้านเปรมนมสด 1" loading="lazy">
+                </div>
+                <div class="gallery-item fade-in" style="animation-delay: 0.2s;">
+                    <img src="บรรยากาศในร้าน/494147542_2529628654043148_5498278050551664507_n.jpg" alt="บรรยากาศร้านเปรมนมสด 2" loading="lazy">
+                </div>
+                <div class="gallery-item fade-in" style="animation-delay: 0.3s;">
+                    <img src="บรรยากาศในร้าน/492549908_2527277360944944_1235157329857653281_n.jpg" alt="บรรยากาศร้านเปรมนมสด 3" loading="lazy">
+                </div>
+                <div class="gallery-item fade-in" style="animation-delay: 0.4s;">
+                    <img src="บรรยากาศในร้าน/492518988_2527277434278270_2006123765050258299_n.jpg" alt="บรรยากาศร้านเปรมนมสด 4" loading="lazy">
+                </div>
+                <div class="gallery-item fade-in" style="animation-delay: 0.5s;">
+                    <img src="บรรยากาศในร้าน/461514505_2344750892530926_8616067714999523478_n.jpg" alt="บรรยากาศร้านเปรมนมสด 5" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Menu -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <h2 data-i18n="menu_title">เมนูแนะนำ</h2>
+                <p data-i18n="menu_desc">คัดสรรวัตถุดิบคุณภาพ เพื่อรสชาติที่ลงตัว ทั้งนมสด ขนมปังปิ้ง และของหวานอีกมากมาย</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="เมนูนมสดเย็น" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_1_title">ขนมปังปิ้งเนยนม</h3>
+                        <p class="price">฿45</p>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" alt="เมนูของหวาน" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_2_title">โทสต์สังขยาใบเตย</h3>
+                        <p class="price">฿89</p>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" alt="เมนูขนมปัง" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_3_title">นมสดคาราเมลเย็น</h3>
+                        <p class="price">฿55</p>
+                    </div>
+                </div>
+                <!-- Menu Item 4 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" alt="เมนูพิเศษ" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_4_title">ปังปิ้งแยมสตรอว์เบอร์รี</h3>
+                        <p class="price">฿45</p>
+                    </div>
+                </div>
+                <!-- Menu Item 5 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" alt="เมนูเครื่องดื่ม" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_5_title">โกโก้เข้มข้นเย็น</h3>
+                        <p class="price">฿60</p>
+                    </div>
+                </div>
+                <!-- Menu Item 6 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" alt="เมนูแนะนำ" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_6_title">ปังปิ้งพริกเผาหมูหยอง</h3>
+                        <p class="price">฿55</p>
+                    </div>
+                </div>
+                <!-- Menu Item 7 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-image">
+                        <img src="เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="เมนูซิกเนเจอร์" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_7_title">เซ็ตอาหารเช้าไข่กระทะ</h3>
+                        <p class="price">฿99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action & Contact -->
+    <footer id="contact" class="footer-section">
+        <div class="container">
+            <div class="footer-content fade-in">
+                <img src="logo.png" alt="โลโก้ เปรมนมสด" class="footer-logo">
+                <h2 data-i18n="footer_title">แวะมาเติมความหวานกันได้นะ</h2>
+                
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="contact_address">123 ถนนตัวอย่าง ตำบลในเมือง อำเภอเมือง อุบลราชธานี 34000</span></p>
+                    <p><i class="fas fa-phone-alt"></i> <span data-i18n="contact_phone">123456789</span></p>
+                    <p><i class="far fa-clock"></i> <span data-i18n="contact_hours">เปิดบริการทุกวัน 10:00 - 20:00 น.</span></p>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-delivery"><i class="fas fa-motorcycle"></i> <span data-i18n="btn_delivery">สั่งเดลิเวอรี่เลย (Grab/LINE MAN)</span></a>
+                    <a href="#" class="btn btn-map"><i class="fas fa-map-marked-alt"></i> <span data-i18n="btn_map">ดูแผนที่มาร้าน</span></a>
+                    <a href="#" class="btn btn-line"><i class="fab fa-line"></i> <span data-i18n="btn_line">แอดไลน์สอบถาม</span></a>
+                    <a href="https://www.facebook.com/wutthisak.tha" target="_blank" class="btn btn-facebook"><i class="fab fa-facebook-f"></i> <span data-i18n="btn_fb">ติดตามผ่าน Facebook</span></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">&copy; 2026 เปรมนมสด (Prem Nomsod). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
